@@ -8,7 +8,7 @@ export const connectRabbitMQ = async () => {
         const connection = await amqp.connect({
             protocol: "amqp",
             hostname: process.env.RABBIT_MQ_HOST,
-            port: 5672,
+            port: 5672, 
             username: process.env.RABBIT_MQ_USERNAME,
             password: process.env.RABBIT_MQ_PASS
         });

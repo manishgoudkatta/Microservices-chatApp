@@ -1,4 +1,4 @@
-import { NextFunction, Request, Response } from "express";
+  import { NextFunction, Request, Response } from "express";
 import { IUser } from "../model/User.js";
 import asyncHandler from "../config/asyncHandler.js";
 import { HTTPSTATUS } from "../config/http.config.js";

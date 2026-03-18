@@ -1,6 +1,7 @@
 import amqp from "amqplib";
 import nodemailer from "nodemailer";
-
+import dotenv from "dotenv";
+dotenv.config();
 
 export const startSendOtpConsumer = async () => {
     try {

@@ -1,4 +1,4 @@
-import { NextFunction, Request, RequestHandler, Response } from "express";
+ import { NextFunction, Request, RequestHandler, Response } from "express";
 
 
 const asyncHandler = (handler: RequestHandler): RequestHandler => {
@@ -6,8 +6,9 @@ const asyncHandler = (handler: RequestHandler): RequestHandler => {
         try {
             await handler(req, res, next);
         } catch (error: any) {
-            next(error);
-            return;
+            res.status(500).json({ message: error.message || "Internal Server Error" });
+            // next(error);
+            // return;
         }
     }
 }

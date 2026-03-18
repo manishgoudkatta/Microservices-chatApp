@@ -220,6 +220,7 @@ export const sendMessage = asyncHandler(async (req: AuthenticatedRequest, res) =
     });
 });
 
+
 export const getMessagesByChat = asyncHandler(async (req: AuthenticatedRequest, res) => {
     const userId = req.user?._id;
     const { chatId } = req.params;

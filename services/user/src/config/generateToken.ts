@@ -3,7 +3,7 @@ import dotenv from "dotenv";
 import { logger } from "./winston.js";
 dotenv.config();
 
-const JWT_SECRET = process.env.JWT_SECRET!;
+const JWT_SECRET = process.env.JWT_SECRET as string;
 
 export const generateToken = (user: any) => {
     try {
